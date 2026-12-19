@@ -1,3 +1,5 @@
+![CalmCompanionApp — Arabic CBT Support Chatbot](assets/banner.jpg)
+
 # CalmCompanionApp — Arabic CBT Support Chatbot
 
 **NLP course project** · Supervisor: Dr. Samar Elbedwehy
@@ -23,6 +25,8 @@ An Arabic chatbot that offers supportive conversations in the style of **Cogniti
 .
 ├── app/
 │   └── CalmCompanion-RN.apk          # Android mobile app (React Native APK)
+├── assets/
+│   └── banner.jpg                    # Repository hero banner
 ├── notebooks/
 │   ├── cbt-gemma-1epoch.ipynb        # QLoRA fine-tuning + evaluation: Gemma 4 E4B
 │   ├── cbt-qwen25-1epoch.ipynb       # QLoRA fine-tuning + evaluation: Qwen2.5-7B
