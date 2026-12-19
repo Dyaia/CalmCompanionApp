@@ -13,8 +13,8 @@ An Arabic chatbot that offers supportive conversations in the style of **Cogniti
 ---
 
 ## Team
-- Ali Abdullah Ali Ali Khalil
 - Dyeie Hamid Mohammed Hamood
+- Ali Abdullah Ali Ali Khalil
 ---
 
 ## What's in this repo
